@@ -1,0 +1,22 @@
+{
+   "first_name":"Savitski",
+   "last_name":"Dzianis",
+   "gender":"male",
+   "age":37,
+   "e-mail":"vsebudet@horosho",
+   "adress":{
+      "city":"Brest",
+      "street":"Gorkogo",
+      "zip":"224016"
+   },
+   "phonenumber":[
+      "1234567",
+      "9876543"
+   ],
+   "marriage":true,
+   "job":"ingeneer",
+   "nationality":"BLR",
+   "hobbies":null,
+   "height":176,
+   "weight":86
+}
